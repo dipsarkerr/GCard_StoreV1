@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | CodeShelf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Schibsted+Grotesk:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+  <main class="wrap">
+    <h1 class="page">All <span class="mark">products</span></h1>
+    <div class="tools">
+      <input type="search" id="search" placeholder="Search, for example Steam" aria-label="Search products">
+      <button class="filter" data-type="all" aria-pressed="true">All</button>
+      <button class="filter" data-type="gift" aria-pressed="false">Gift cards</button>
+      <button class="filter" data-type="subscription" aria-pressed="false">Subscriptions</button>
+    </div>
+    <ul class="rows" id="list"></ul>
+    <p id="empty" hidden>No product matches that search. Try a shorter word or choose All.</p>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
